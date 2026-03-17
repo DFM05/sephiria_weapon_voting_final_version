@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+community_votes.db
+pyproject.toml
+uv.lock
