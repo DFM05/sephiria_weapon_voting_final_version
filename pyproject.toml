@@ -1,0 +1,9 @@
+[project]
+name = "sephiria-weapon"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "streamlit>=1.55.0",
+    "streamlit-local-storage>=0.0.25",
+    "bcrypt>=4.2.0,<5.0.0",
+]

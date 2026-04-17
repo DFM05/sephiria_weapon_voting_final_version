@@ -1,6 +1,9 @@
 .streamlit/secrets.toml
 .venv/
 __pycache__/
+*.pyc
 community_votes.db
-pyproject.toml
-uv.lock
+.DS_Store
+._*
+.claude/
+CLAUDE.md
