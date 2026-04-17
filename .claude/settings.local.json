@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run:*)",
+      "Bash(pkill -f \"streamlit run voting.py\")",
+      "Bash(python3:*)",
+      "Bash(pkill -f \"streamlit run\")",
+      "Bash(uv sync:*)",
+      "Bash(streamlit:*)"
+    ]
+  }
+}
